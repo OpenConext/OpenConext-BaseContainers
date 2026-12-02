@@ -7,4 +7,5 @@
       <Initiator id="SAML2" />
       <Binding id="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" path="/SAML2/POST" />
     </Service>
+  </Protocol>
 </Protocols>
