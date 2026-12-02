@@ -5,11 +5,11 @@
           xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata"
           clockSkew="180">
 
-<ApplicationDefaults 
-  entityID="${SHIB_ENTITYID}" 
-  REMOTE_USER="name-id" 
+<ApplicationDefaults
+  entityID="${SHIB_ENTITYID}"
+  REMOTE_USER="name-id"
   policyId="blockUnsolicited"
-  signing="false" 
+  signing="false"
   encryption="false"
 	signingAlg="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256">
         <Sessions
@@ -34,7 +34,7 @@
           <Handler type="DiscoveryFeed" Location="/DiscoFeed"/>
         </Sessions>
 
-        <Errors 
+        <Errors
            session="sessionError.html"
                 metadata="metadataError.html"
                 access="accessError.html"

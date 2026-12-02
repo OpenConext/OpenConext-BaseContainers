@@ -1,0 +1,10 @@
+<Protocols xmlns="urn:mace:shibboleth:2.0:native:sp:protocols">
+
+  <!-- SAML 2.0 -->
+  <!-- this is the only thing we really need.  Get rid of everything else -->
+  <Protocol id="SAML2">
+    <Service id="SSO">
+      <Initiator id="SAML2" />
+      <Binding id="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-POST" path="/SAML2/POST" />
+    </Service>
+</Protocols>
