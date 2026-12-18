@@ -16,8 +16,8 @@ RUN \
     rm -rf /var/lib/apt/lists/* /var/cache/apt /var/log/alternatives.log /var/log/apt /var/log/dpkg.log
 RUN npm install -g yarn --force
 
-# enable xdebug
-RUN docker-php-ext-enable xdebug
+# install and enable xdebug
+RUN pecl install -f xdebug && docker-php-ext-enable xdebug && rm -rf /tmp/pear
 COPY ./conf/xdebug.ini /usr/local/etc/php/conf.d/docker-php-ext-xdebug.ini
 
 RUN mkdir -p /var/www/html/public
